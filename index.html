@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jean Lin Wilfried Koffi</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #0F172A;
+            color: #0F172A;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        button{
+            margin-left: 47%;
+            margin-top: 10px;
+            padding: 5px 6px;
+            border-radius: 20px;
+            border: none;
+            cursor: pointer;
+            background: white;
+            color: #0F172A;
+        }
+        
+        header{
+            background: linear-gradient(to right, #0F172A, #38BDF8);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0px 50px;
+            border-radius: 25px;
+            margin: 30px 50px;
+        }
+
+        header img{
+            height: 90px;
+            border-radius: 20px;
+        }
+
+        nav{
+            display: flex;
+            gap: 40px;
+        }
+
+        nav a{
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+            font-size: 20px;
+        }
+
+        nav a:hover{
+            color: #0F172A;
+        }
+
+        .moi{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin: 60px 50px;
+            padding: 60px;
+            border-radius: 30px;
+            color: white;
+            background-image: url(écran3.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        .moi-text h1{
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .moi-text p{
+            font-size: 18px;
+            color: #94A3B8;
+        }
+
+        .moi img{
+            height: 280px;
+            border-radius: 30px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+
+        section{
+            background: #F8FAFC;
+            margin: 40px 50px;
+            padding: 50px;
+            border-radius: 25px;
+        }
+
+        section h2{
+            text-align: center;
+            color: #38BDF8;
+            margin-bottom: 30px;
+            font-size: 28px;
+        }
+
+        .apropos p,
+        .passion p{
+            line-height: 1.8;
+            font-size: 16px;
+        }
+
+        footer{
+            text-align: center;
+            color: #94A3B8;
+            padding: 30px;
+            font-size: 14px;
+        }
+
+        /* MODE CLAIR */
+        body.clair {
+            background-color: white;
+            color: white;
+        }
+
+        body.clair button{
+            margin-left: 46%;
+            margin-top: 10px;
+            padding: 5px 6px;
+            border-radius: 20px;
+            border: none;
+            cursor: pointer;
+            background: #0F172A;
+            color: white;
+        }
+
+        body.clair header {
+            background: linear-gradient(to right, white, #38BDF8);
+        }
+
+        body.clair header img{
+            height: 90px;
+            border-radius: 20px;
+        }
+
+        body.clair section {
+            background-color: #0F172A;
+            color: white;
+        }
+
+        body.clair nav a{
+            color: #0F172A;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+            font-size: 20px;
+        }
+
+        body.clair nav a:hover{
+            color: white;
+        }
+
+        body.clair .moi{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin: 60px 50px;
+            padding: 60px;
+            border-radius: 30px;
+            color: #0F172A;
+            background-image: url(écran4.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        body.clair .moi-text p{
+            font-size: 18px;
+            color: #94A3B8;
+        }
+
+        /* Responsive */
+        @media (max-width: 900px){
+            .moi,
+            .apropos{
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .moi img{
+                margin-top: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <button id="toggleClair">☀️ Mode clair</button>
+
+    <header>
+        <img id="bgImage" src="ChatGPT Image 31 janv. 2026, 22_37_25.png" alt="logo">
+        <nav>
+            <a href="#apropos">À propos</a>
+            <a href="#passion">Ma passion</a>
+        </nav>
+    </header>
+
+    <!-- MOI -->
+    <div class="moi">
+        <div class="moi-text">
+            <h1>Bonjour, je suis <br> JEAN LIN WILFRIED KOFFI</h1>
+            <p>Étudiant en informatique • Développement web & jeux</p>
+        </div>
+        <img src="ma photo.jpeg" alt="Photo de moi">
+    </div>
+
+    <!-- A PROPOS DE MOI -->
+    <section id="apropos">
+        <h2>À propos de moi</h2>
+        <div class="apropos">
+            <div>
+                <p>
+                    Issu d’un parcours en informatique, je m’intéresse particulièrement au développement web et au développement de jeux.
+                    J’ai commencé par apprendre les bases du développement web à l'Université Virtuelle de Côte d'Ivoire. Aujourd'hui en Licence 2,<br> 
+                    je continue à apprendre à travers des projets personnels.
+                    <br><br>
+                    Curieux et motivé, j’aime comprendre comment les sites et les applications sont conçus, analyser les jeux
+                    et progresser continuellement en pratiquant.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- MA PASSION -->
+    <section id="passion" class="passion">
+        <h2>Ma passion</h2>
+        <p>
+            Ma passion est le développement web et les jeux. J’aime créer des pages web, tester des idées et voir mes projets
+            prendre forme à l’écran.
+            <br><br>
+            Créer une page ou un jeu, faire apparaître un message ou déplacer un personnage me montre qu’avec quelques lignes de code, il est possible de donner vie à ses idées.
+            Transformer une idée simple en quelque chose de concret grâce au code est ce qui me motive le plus.
+        </p>
+    </section>
+
+    <footer>
+        © 2026 – Jean Lin Wilfried Koffi
+    </footer>
+
+    <script>
+        const btn = document.getElementById("toggleClair");
+        const img = document.getElementById("bgImage");
+
+        btn.addEventListener("click", () => {
+            document.body.classList.toggle("clair");
+
+            // changer le logo
+            if (document.body.classList.contains("clair")) {
+                btn.textContent = "🌙 Mode sombre";
+            } else {
+                btn.textContent = "☀️ Mode clair"; 
+            }
+        
+            // changer l'image
+            if (document.body.classList.contains("clair")) {
+                img.src = "ChatGPT Image 5 févr. 2026, 20_38_51.png";
+            } else {
+                img.src = "ChatGPT Image 31 janv. 2026, 22_37_25.png";
+            }
+        });
+    </script>
+
+</body>
+</html>
